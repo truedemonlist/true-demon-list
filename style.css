@@ -1,4 +1,5 @@
 body {
+    min-height: 100vh;
     background: linear-gradient(to right, blue, pink);
 }
 
@@ -9,7 +10,7 @@ body {
     background: linear-gradient(to right, lightgreen, yellow);
 }
 
-#demons, #leaderboard{
+#demons, #leaderboard, #moderators{
     position: relative;
     display: flex;
     flex-direction: column;
@@ -20,6 +21,6 @@ body {
     background: linear-gradient(to right, red, yellow)
 }
 
-#demons img{
-    width: 500px;
+#moderators {
+    background: linear-gradient(to right, red, blue)
 }
