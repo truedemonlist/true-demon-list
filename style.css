@@ -8,6 +8,7 @@ body {
     align-items: baseline;
     gap: 10rem;
     background: linear-gradient(to right, lightgreen, yellow);
+    animation: moveDown 1s;
 }
 
 #demons, #leaderboard, #moderators{
@@ -17,10 +18,33 @@ body {
     align-items: center;
 }
 
+#demons iframe, #demons h3, #demons h1 {
+    transform: translateX(-1000px);
+    animation: moveRight 0.3s ease-out both;
+}
+
 #leaderboard {
     background: linear-gradient(to right, red, yellow)
 }
 
 #moderators {
     background: linear-gradient(to right, red, blue)
+}
+
+@keyframes moveRight {
+    from {
+        transform: translateX(-1000px)
+    }
+    to {
+        transform: translateX(0px);
+    }
+}
+
+@keyframes moveDown {
+    from {
+        transform: translatey(-300px)
+    }
+    to {
+        transform: translatey(0px);
+    }
 }
