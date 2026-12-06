@@ -31,6 +31,13 @@ body {
     background: linear-gradient(to right, red, blue)
 }
 
+#openCard {
+    border-radius: 15vh;
+    width: 10vh;
+    height: 5vh;
+    background-color: red;
+}
+
 @keyframes moveRight {
     from {
         transform: translateX(-1000px)
