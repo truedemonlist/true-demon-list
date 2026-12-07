@@ -6,7 +6,8 @@ body {
 #top {
     display: flex;
     align-items: baseline;
-    gap: 10rem;
+    gap: 3vh;
+    padding-left: 10vh;
     background: linear-gradient(to right, lightgreen, yellow);
     animation: moveDown 1s;
 }
@@ -31,11 +32,19 @@ body {
     background: linear-gradient(to right, red, blue)
 }
 
-#openCard {
-    border-radius: 15vh;
-    width: 10vh;
-    height: 5vh;
-    background-color: red;
+#openCard, #demonGachaBtn {
+    border-radius: 5vh;
+    width: 20vh;
+    height: 10vh;
+    background-color: blue;
+}
+
+#openCard:hover, #demonGachaBtn:hover {
+    background-color: rgb(0, 0, 150)
+}
+
+#openCard:active, #demonGachaBtn:active {
+    background-color: #000153;
 }
 
 @keyframes moveRight {
