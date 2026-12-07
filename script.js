@@ -11,7 +11,7 @@ const demons = document.querySelectorAll("#demons h1")
 function getDemon() {
     const pick = demons[Math.floor(Math.random() * demons.length)].textContent;
     document.getElementById("pulledText").textContent = pick
-    if (pick === "#1") {
+    if (pick === "#1. Stalemate Redux") {
         pulledText.style.color = "yellow";
     } else {
         pulledText.style.color = "white";
