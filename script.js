@@ -59,7 +59,7 @@ async function loadLeaderboard() {
         return;
     }
 
-    const list = document.getElementById("leaderboard");
+    const list = document.getElementById("dgleaderboard");
     list.innerHTML = "";
 
     data.forEach(row => {
